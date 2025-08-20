@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini-curso: Fermentaciones limpias — Curso de cerveza (clase en vivo)</title>
+  <meta name="description" content="Clase en vivo gratuita: aprende a controlar la fermentación para eliminar off-flavors. Ideal para cerveceros caseros y profesionales." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#f59e0b;--muted:#94a3b8;--white:#f8fafc}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:linear-gradient(180deg,#071024 0%, #071a2e 100%); color:var(--white);}
+    .container{max-width:1000px;margin:32px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,#f97316,#f59e0b);display:flex;align-items:center;justify-content:center;font-weight:700;color:#0b1220}
+    h1{font-size:28px;margin:0}
+    p.lead{color:var(--muted);margin-top:8px}
+    .grid{display:grid;grid-template-columns:1fr 380px;gap:24px;margin-top:20px}
+    .card{background:rgba(255,255,255,0.03);padding:20px;border-radius:12px}
+    .hero-bullets{list-style:none;padding:0;margin:16px 0}
+    .hero-bullets li{margin:8px 0;color:var(--muted)}
+    .cta{display:flex;gap:12px;align-items:center}
+    .btn{background:var(--accent);color:#071124;padding:12px 16px;border-radius:10px;border:0;font-weight:600;cursor:pointer}
+    .secondary{background:transparent;border:1px solid rgba(255,255,255,0.08);color:var(--white);padding:10px 14px;border-radius:10px}
+    form label{display:block;font-size:13px;margin:10px 0 6px;color:var(--muted)}
+    form input, form select{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:rgba(255,255,255,0.02);color:var(--white)}
+    .small{font-size:13px;color:var(--muted)}
+    .testimonials{margin-top:18px}
+    .testimonials .t{background:rgba(255,255,255,0.02);padding:12px;border-radius:8px;margin-bottom:10px}
+    footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
+    @media(max-width:880px){.grid{grid-template-columns:1fr;}.container{padding:18px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Wireframe note: header, hero left (value), signup card right -->
+    <header>
+      <div class="brand">
+        <div class="logo">B</div>
+        <div>
+          <div style="font-size:12px;color:var(--muted)">Curso</div>
+          <strong>Fermentaciones limpias</strong>
+        </div>
+      </div>
+      <div class="nav small">
+        <span style="margin-right:12px">Instructor</span>
+        <span style="margin-right:12px">Temario</span>
+        <span>FAQ</span>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section>
+        <div class="card">
+          <h1>Mini-curso en vivo: <br/>Cómo ajustar la fermentación para cervezas limpias</h1>
+          <p class="lead">Clase en vivo gratuita (60 min) + material descargable. Dirigido a cerveceros caseros y profesionales que quieren reducir off‑flavors y mejorar consistencia.</p>
+
+          <ul class="hero-bullets">
+            <li>✅ Control práctico de temperatura y timing de repunte</li>
+            <li>✅ Selección y manejo de levaduras para perfiles limpios</li>
+            <li>✅ Rutina de sanitización y detección temprana de problemas</li>
+            <li>✅ Q&A en vivo con ejemplos reales y correcciones</li>
+          </ul>
+
+          <div style="margin-top:12px" class="small">Próxima sesión: <strong>Miércoles 10 de septiembre • 19:00 (hora local)</strong></div>
+
+          <!-- Instructor / trust -->
+          <div style="display:flex;gap:12px;align-items:center;margin-top:18px">
+            <div style="width:64px;height:64px;border-radius:8px;background:linear-gradient(135deg,#065f46,#10b981);display:flex;align-items:center;justify-content:center;font-weight:700">HA</div>
+            <div>
+              <div style="font-weight:700">Hideki Arao</div>
+              <div class="small">Lead Brewer con 10 años de experiencia • Diploma in Brewing • +20 medallas</div>
+            </div>
+          </div>
+
+          <!-- Social proof / testimonials -->
+          <div class="testimonials">
+            <div style="margin-top:14px;font-weight:700">Lo que dicen alumnos anteriores</div>
+            <div class="t">"Gracias al curso reduje ácido en mis IPA y mejoró la estabilidad del lote" — Juan, microcervecero</div>
+            <div class="t">"Muy práctico: pasos claros para ajustar el control de temperatura" — Laura, homebrewer</div>
+          </div>
+
+          <!-- FAQ short -->
+          <div style="margin-top:16px">
+            <div style="font-weight:700">¿Qué recibiré?</div>
+            <div class="small">Clase en vivo (grabación disponible 48h), PDF con checklist de fermentación, hoja de cálculo ABV/attenuation.</div>
+          </div>
+        </div>
+
+        <!-- Additional conversion area: benefits, what you'll learn -->
+        <div class="card" style="margin-top:16px">
+          <h3 style="margin:0 0 8px 0">¿A quién va dirigido?</h3>
+          <ul class="hero-bullets">
+            <li>Cerveceros caseros que quieren lotes más limpios y repetibles.</li>
+            <li>Profesionales que buscan mejorar procesos en planta pequeña.</li>
+            <li>Personas que quieren comprender mejor la levadura y sus cuidados.</li>
+          </ul>
+        </div>
+
+      </section>
+
+      <!-- Signup card (RIGHT) -->
+      <aside>
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-size:12px;color:var(--muted)">Reserva tu plaza</div>
+              <div style="font-weight:700;font-size:18px">Clase en vivo — gratis</div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:12px;color:var(--muted)">Plazas limitadas</div>
+              <div style="font-weight:700">30</div>
+            </div>
+          </div>
+
+          <form id="leadForm" style="margin-top:12px" onsubmit="event.preventDefault();submitForm();">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" placeholder="Nombre completo" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="tu@email.com" required />
+
+            <label for="level">¿Eres?</label>
+            <select id="level" name="level">
+              <option value="homebrewer">Cervecero casero</option>
+              <option value="professional">Profesional / microcervecería</option>
+              <option value="curious">Curioso / estudiante</option>
+            </select>
+
+            <label for="utm" class="small">Código (opcional)</label>
+            <input id="utm" name="utm" placeholder="utm_source=facebook" />
+
+            <div style="margin-top:12px;display:flex;gap:8px;align-items:center">
+              <button class="btn" type="submit">Reservar plaza</button>
+              <button class="secondary" type="button" onclick="window.location='#faq'">Ver FAQ</button>
+            </div>
+
+            <div style="margin-top:10px" class="small">Al registrarte recibirás un email con el enlace a la clase y el material. 0 spam — solo información relevante.</div>
+          </form>
+
+          <div id="thanks" style="display:none;margin-top:12px;background:rgba(0,0,0,0.2);padding:10px;border-radius:8px">¡Gracias! Revisa tu correo para confirmar tu plaza.</div>
+
+          <script>
+            function submitForm(){
+              // Simula envío. Reemplazar por endpoint real (Mailchimp/ConvertKit/Google Forms/API)
+              document.getElementById('leadForm').style.display='none';
+              document.getElementById('thanks').style.display='block';
+              // TODO: fetch('/api/lead', {method:'POST', body: new FormData(...)} )
+            }
+          </script>
+
+        </div>
+
+        <!-- Mini pricing / path to paid course -->
+        <div class="card" style="margin-top:14px">
+          <div style="font-weight:700">Siguiente paso (opcional)</div>
+          <div class="small">Al final de la clase habrá oferta especial para el curso completo (6 módulos). Descuento exclusivo para asistentes.</div>
+        </div>
+
+      </aside>
+    </main>
+
+    <footer>
+      <div>© 2025 — Curso Fermentaciones limpias • Instructor: Hideki Arao</div>
+      <div style="margin-top:6px" class="small">Política de privacidad • Términos • Contacto</div>
+    </footer>
+
+    <!-- Developer notes / wireframe (not visible in final site):
+      - Header: logo + nav
+      - Left: Hero value + benefits + instructor + testimonials
+      - Right: Signup card with form + small pricing box
+      - Below fold (optional): full syllabus, recordings, deeper testimonials, contact
+      - Integrations suggested: Mailchimp/ConvertKit/API for leads, Calendly for bookings, Stripe for payments.
+      - Utm example for campaigns: ?utm_source=facebook&utm_campaign=webinar_sep10
+    -->
+
+  </div>
+</body>
+</html>
